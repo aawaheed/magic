@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-16T15:24:15Z",
+ "generated": "2026-12-17T10:58:30Z",
  "commit": "954814b33ebadd02c830f2d4f6c8e4b475b3c5fd",
  "open": {
-  "critical": 1,
+  "critical": 2,
   "high": 4,
   "moderate": 0,
   "low": 0
  },
- "open-count": 5,
+ "open-count": 6,
  "suppressed": {
   "critical": 0,
   "high": 0,
@@ -15,7 +15,7 @@
   "low": 0
  },
  "suppressed-count": 0,
- "findings-count": 5,
+ "findings-count": 6,
  "findings": [
   {
    "ecosystem": "npm",
@@ -45,6 +45,17 @@
    "version": "7.4.0 - 11.0.7",
    "severity": "high",
    "advisory": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw",
+   "projects": 1,
+   "suppressed": false,
+   "reason": null,
+   "fix": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "vite",
+   "version": "8.3.0 - 8.3.6",
+   "severity": "critical",
+   "advisory": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
    "projects": 1,
    "suppressed": false,
    "reason": null,
