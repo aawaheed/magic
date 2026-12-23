@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-22T11:37:05Z",
+ "generated": "2026-12-23T11:29:13Z",
  "commit": "954814b33ebadd02c830f2d4f6c8e4b475b3c5fd",
  "open": {
   "critical": 2,
-  "high": 6,
+  "high": 7,
   "moderate": 0,
   "low": 0
  },
- "open-count": 8,
+ "open-count": 9,
  "suppressed": {
   "critical": 0,
   "high": 0,
@@ -15,7 +15,7 @@
   "low": 0
  },
  "suppressed-count": 0,
- "findings-count": 8,
+ "findings-count": 9,
  "findings": [
   {
    "ecosystem": "npm",
@@ -34,6 +34,17 @@
    "version": "<=3.4.18",
    "severity": "high",
    "advisory": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
+   "projects": 1,
+   "suppressed": false,
+   "reason": null,
+   "fix": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "es-toolkit",
+   "version": ">=1.26.0 <1.53.1",
+   "severity": "high",
+   "advisory": "https://github.com/advisories/GHSA-mc5p-3gj7-h877",
    "projects": 1,
    "suppressed": false,
    "reason": null,
