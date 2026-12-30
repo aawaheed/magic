@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T12:33:01Z",
+ "generated": "2026-12-30T11:53:21Z",
  "commit": "954814b33ebadd02c830f2d4f6c8e4b475b3c5fd",
  "open": {
   "critical": 2,
@@ -53,7 +53,7 @@
   {
    "ecosystem": "npm",
    "package": "minimatch",
-   "version": "7.4.0 - 11.0.7",
+   "version": "7.4.0 - 11.0.24",
    "severity": "high",
    "advisory": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw",
    "projects": 1,
