@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-30T11:53:21Z",
+ "generated": "2026-12-31T12:19:48Z",
  "commit": "954814b33ebadd02c830f2d4f6c8e4b475b3c5fd",
  "open": {
   "critical": 2,
-  "high": 7,
-  "moderate": 0,
+  "high": 8,
+  "moderate": 1,
   "low": 0
  },
- "open-count": 9,
+ "open-count": 11,
  "suppressed": {
   "critical": 0,
   "high": 0,
@@ -15,8 +15,19 @@
   "low": 0
  },
  "suppressed-count": 0,
- "findings-count": 9,
+ "findings-count": 11,
  "findings": [
+  {
+   "ecosystem": "npm",
+   "package": "@isaacs/nonrecursive-glob-match",
+   "version": "1.0.1 - 1.1.10",
+   "severity": "moderate",
+   "advisory": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+   "projects": 1,
+   "suppressed": false,
+   "reason": null,
+   "fix": true
+  },
   {
    "ecosystem": "npm",
    "package": "cross-spawn",
@@ -45,6 +56,17 @@
    "version": ">=1.26.0 <1.53.1",
    "severity": "high",
    "advisory": "https://github.com/advisories/GHSA-mc5p-3gj7-h877",
+   "projects": 1,
+   "suppressed": false,
+   "reason": null,
+   "fix": true
+  },
+  {
+   "ecosystem": "npm",
+   "package": "js-yaml",
+   "version": "4.0.0 - 4.3.2",
+   "severity": "high",
+   "advisory": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j",
    "projects": 1,
    "suppressed": false,
    "reason": null,
@@ -86,7 +108,7 @@
   {
    "ecosystem": "npm",
    "package": "ws",
-   "version": "7.0.0 - 7.5.13",
+   "version": "7.0.0 - 7.5.15",
    "severity": "high",
    "advisory": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
    "projects": 1,
